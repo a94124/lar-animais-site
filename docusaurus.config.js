@@ -11,11 +11,9 @@ const config = {
     v4: true,
   },
 
-  // Endereço do site no GitHub Pages
   url: 'https://a94124.github.io',
   baseUrl: '/lar-animais-site/',
 
-  // Configuração do deploy (npm run deploy)
   organizationName: 'a94124',
   projectName: 'lar-animais-site',
 
@@ -56,23 +54,4 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/docusaurus-social-card.jpg',
-      colorMode: {
-        respectPrefersColorScheme: true,
-      },
-      navbar: {
-        title: 'Lar de Animais',
-        logo: {
-          alt: 'Logótipo do Lar de Animais',
-          src: 'img/logo.svg',
-        },
-        items: [
-          {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
-            position: 'left',
-            label: 'Documentação',
-          },
-          {to: '/blog', label: 'Blog', position: 'left'},
-          {
-            href: 'https://github.com/a94124/lar-
+      image:

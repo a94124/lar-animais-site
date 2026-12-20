@@ -11,11 +11,9 @@ const config = {
     v4: true,
   },
 
-  // Endereço do site no GitHub Pages
   url: 'https://a94124.github.io',
   baseUrl: '/lar-animais-site/',
 
-  // Configuração do deploy (npm run deploy)
   organizationName: 'a94124',
   projectName: 'lar-animais-site',
 
@@ -75,4 +73,46 @@ const config = {
           },
           {to: '/blog', label: 'Blog', position: 'left'},
           {
-            href: 'https://github.com/a94124/lar-
+            href: 'https://github.com/a94124/lar-animais',
+            label: 'GitHub',
+            position: 'right',
+          },
+        ],
+      },
+      footer: {
+        style: 'dark',
+        links: [
+          {
+            title: 'Documentação',
+            items: [
+              {label: 'Introdução', to: '/docs/intro'},
+            ],
+          },
+          {
+            title: 'Projeto',
+            items: [
+              {
+                label: 'Repositório da aplicação',
+                href: 'https://github.com/a94124/lar-animais',
+              },
+              {
+                label: 'Repositório do site',
+                href: 'https://github.com/a94124/lar-animais-site',
+              },
+            ],
+          },
+          {
+            title: 'Mais',
+            items: [{label: 'Blog', to: '/blog'}],
+          },
+        ],
+        copyright: `© ${new Date().getFullYear()} Lar de Animais, UAlg (ISE). Feito com Docusaurus.`,
+      },
+      prism: {
+        theme: prismThemes.github,
+        darkTheme: prismThemes.dracula,
+      },
+    }),
+};
+
+export default config;

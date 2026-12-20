@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunklar_animais_site=self.webpackChunklar_animais_site||[]).push([["3220"],{1912(a){a.exports=JSON.parse('{"blogBasePath":"/lar-animais-site/blog","blogTitle":"Blog","authorsListPath":"/lar-animais-site/blog/authors"}')}}]);

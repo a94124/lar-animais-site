@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunklar_animais_site=self.webpackChunklar_animais_site||[]).push([["4198"],{3473(a){a.exports=JSON.parse('{"metadata":{"permalink":"/lar-animais-site/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
